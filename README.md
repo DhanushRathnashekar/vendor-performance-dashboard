@@ -2,6 +2,8 @@
 
 A Power BI dashboard built on top of my [vendor performance data warehouse](https://github.com/DhanushRathnashekar/vendor-performance-warehouse). It answers: which vendors do we spend the most with, how fast do they deliver, how fast do we pay them, and which ones deserve a closer look?
 
+*Completed as an assigned analysis task during my volunteer Supply Chain Analyst role at Community Dreams Foundation (Oct 2025 – Oct 2026).*
+
 ![Dashboard](dashboard.png)
 
 ## What it shows
